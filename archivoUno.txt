@@ -1,7 +1,1 @@
-Creación de usuario         
-
-id
-nombre
-usuario
-contraseña
-estado
+Creación de usuario
