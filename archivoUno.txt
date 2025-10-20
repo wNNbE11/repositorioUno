@@ -1,1 +1,6 @@
-Creación de usuario
+Creación de usuario         
+
+id
+nombre
+usuario
+contraseña
