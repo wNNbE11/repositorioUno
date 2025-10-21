@@ -1,1 +1,6 @@
 Creación de tabla usuario
+
+id
+nombre
+apellido
+contaseña
